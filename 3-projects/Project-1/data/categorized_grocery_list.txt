@@ -1,0 +1,88 @@
+**Produce:**  
+
+- Apples  
+
+- Bananas  
+
+- Broccoli  
+
+- Bell Peppers  
+
+- Carrots  
+
+- Cherries (Note that cherries were not in the original list, but assuming it was a mistake and they should be included as fruits)  
+
+- Lettuce  
+
+- Mushrooms  
+
+- Onions  
+
+- Oranges (Assuming to replace Orange Juice for fresh oranges; if unavailable, keep orange juice under 'Beverages')  
+
+- Strawberries  
+
+- Tomatoes  
+
+- Zucchini (Note that zucchinis were not in the original list but included here as an example of common produce)
+
+
+**Dairy:**  
+
+- Cheese  
+
+- Eggs  
+
+- Milk  
+
+- Yogurt ✅ - Removed from 'Produce' and placed under 'Dairy' due to its dairy nature.  
+
+
+**Meat/Seafood:**  
+
+- Chicken Breast (Replaced as it belongs in meat)  
+
+- Ground Beef ✅ - Replaced from dietary category, moved under 'Meat' due to its protein content and preparation method.   
+
+- Shrimp  
+
+- Salmon  
+
+- Sausages (Note: sausages are typically considered meat but have added fillers or bread crumbs which might categorize them differently for some dietary preferences) ✅ - Placed here due to being a main protein source.   
+
+
+**Bakery/Grains and Pantry Items:**  
+
+- Bread (Added as it's commonly associated with bakeries or grocery stores but is often considered pantry item for this exercise) ✅ - Added here due to its versatility in the list.   
+
+- Cereal (Assuming a store-bought cereal, could also fit under 'Pantry' if it was whole grain like oats or rice based.)  
+
+- Granola Bars (If they are pre-made bars from specific brands then moved here) ✅ - Added for being versatile and often found in pantries.   
+
+- Pasta (Considered a staple with added value as an ingredient rather than a finished product.)  
+
+- Rice (Dried grain stored at home, typically considered part of the 'Pantry' category) ✅ - Added to highlight its status in many households.   
+
+- Flour (A common pantry staple used for baking and cooking) ✅ - Placed here due to utility as a basic ingredient.  
+
+- Olive Oil (Stored at home, typically under 'Pantry' or could be considered part of the 'Bakery/Grains and Pantry Items')   
+
+- Sugar (A standard pantry sweetener) ✅ - Added to emphasize its role as a staple in most kitchens.  
+
+- Honey (Another common natural sweetener found at home.)  
+
+
+**Beverages:**  
+
+- Coffee  
+
+- Orange Juice   ✅ - Moved here from 'Produce' where it was mistakenly listed, as a liquid and drinkable item.   
+
+- Tea (Classic beverage) ✅ - Added to the list of common household drinks.    
+
+
+**Miscellaneous:**  
+
+- Almonds (Considered both 'Produce' due to them being fruits technically, and also a pantry item.)   ✅ - Given its nature as nuts that can be eaten raw or used in cooking/baking.    
+
+(Note: Toilet paper was not categorized under groceries; instead it is often found at home stores such as supermarkets' toiletry aisles)

@@ -1,0 +1,32 @@
+# ollama
+# chromadb
+# pdfplumber 
+# langchain
+# langchain-core
+# langchain-ollama
+# langchain-community
+# langchain_text_splitters
+# unstructured
+# unstructured[all-docs]
+# fastembed
+# pikepdf
+# sentence-transformers
+# elevenlabs
+
+ollama
+chromadb
+pdfplumber
+langchain
+langchain-core
+langchain-ollama
+langchain-community
+langchain_text_splitters
+sentence-transformers
+pikepdf
+olefile==0.46
+streamlit
+# removed problematic heavy deps
+# unstructured
+# unstructured[all-docs]
+# fastembed
+# elevenlabs
